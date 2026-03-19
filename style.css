@@ -39,7 +39,8 @@ form .display input{
     text-align: right;
     flex: 1;
     box-shadow: none;
-    font-size: 40px;
+    font-size: 45px;
+    color: white;
 }
 #equal{
     width: 145px;
